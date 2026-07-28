@@ -1,1 +1,1 @@
-* Outmate
+# Outmate - Deal Pipeline Management
